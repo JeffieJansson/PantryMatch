@@ -1,5 +1,5 @@
-//export const API_URL = 'https://pantrymatch.onrender.com';
-export const API_URL = 'http://localhost:8080';
+export const API_URL = 'https://pantrymatch.onrender.com';
+//export const API_URL = 'http://localhost:8080';
 
 // Helper to handle fetch responses
 async function handleResponse(response) {
